@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1786962543 source:c:\dsa_lab\slist\main.c
+
+1786962233 source:c:\dsa_lab\slist\slist.c
+	<stdio.h>
+	<stddef.h>
+	<assert.h>
+	"slist.h"
+	<stdlib.h>
+	<assert.h>
+
+1786961117 c:\dsa_lab\slist\slist.h
+	<stdio.h>
+	<stdint.h>
+
